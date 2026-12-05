@@ -3186,7 +3186,7 @@ UID:eco-ExistingHomeSales-202612091500
 SUMMARY:Existing Home Sales
 DTSTART:20261209T150000Z
 DTEND:20261209T153000Z
-DESCRIPTION:Currency: USD\nActual: N/A\nForecast: N/A\nPrevious: 3.75M
+DESCRIPTION:Currency: USD\nActual: N/A\nForecast: 3.65M\nPrevious: 3.75M
 END:VEVENT
 BEGIN:VEVENT
 UID:eco-CrudeOilInventories-202612091530
@@ -3235,21 +3235,21 @@ UID:eco-CPIYoY-202612101330
 SUMMARY:CPI (YoY)
 DTSTART:20261210T133000Z
 DTEND:20261210T140000Z
-DESCRIPTION:Currency: USD\nActual: N/A\nForecast: N/A\nPrevious: 3.7%
+DESCRIPTION:Currency: USD\nActual: N/A\nForecast: 3.7%\nPrevious: 3.7%
 END:VEVENT
 BEGIN:VEVENT
 UID:eco-CPIMoM-202612101330
 SUMMARY:CPI (MoM)
 DTSTART:20261210T133000Z
 DTEND:20261210T140000Z
-DESCRIPTION:Currency: USD\nActual: N/A\nForecast: 0%\nPrevious: 0.4%
+DESCRIPTION:Currency: USD\nActual: N/A\nForecast: -0.1%\nPrevious: 0.4%
 END:VEVENT
 BEGIN:VEVENT
 UID:eco-InitialJoblessClaims-202612101330
 SUMMARY:Initial Jobless Claims
 DTSTART:20261210T133000Z
 DTEND:20261210T140000Z
-DESCRIPTION:Currency: USD\nActual: N/A\nForecast: N/A\nPrevious: 181K
+DESCRIPTION:Currency: USD\nActual: N/A\nForecast: 193K\nPrevious: 181K
 END:VEVENT
 BEGIN:VEVENT
 UID:eco-30YearBondAuction-202612101800
@@ -3382,7 +3382,7 @@ UID:earn-AZO-20261208
 SUMMARY:[Earning] AutoZone Inc
 DTSTART:20261208T130000Z
 DTEND:20261208T140000Z
-DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 35.4\nRevenue Actual: N/A\nRevenue Forecast: 4.94B
+DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 35.24\nRevenue Actual: N/A\nRevenue Forecast: 4.94B
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-SNPS-20261208
@@ -3410,7 +3410,7 @@ UID:earn-COST-20261210
 SUMMARY:[Earning] Costco Wholesale Corp
 DTSTART:20261210T211500Z
 DTEND:20261210T221500Z
-DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 4.92\nRevenue Actual: N/A\nRevenue Forecast: 74.35B
+DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 4.92\nRevenue Actual: N/A\nRevenue Forecast: 74.54B
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-ORCL-20261214
@@ -3431,21 +3431,21 @@ UID:earn-LEN-20261216
 SUMMARY:[Earning] Lennar Corporation Class A
 DTSTART:20261216T211500Z
 DTEND:20261216T221500Z
-DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 1.43\nRevenue Actual: N/A\nRevenue Forecast: 8.74B
+DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 1.43\nRevenue Actual: N/A\nRevenue Forecast: 8.73B
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-ACN-20261217
 SUMMARY:[Earning] Accenture plc
 DTSTART:20261217T130000Z
 DTEND:20261217T140000Z
-DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 3.95\nRevenue Actual: N/A\nRevenue Forecast: 19.38B
+DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 3.95\nRevenue Actual: N/A\nRevenue Forecast: 19.36B
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-MU-20261217
 SUMMARY:[Earning] Micron Technology Inc
 DTSTART:20261217T211500Z
 DTEND:20261217T221500Z
-DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 38.25\nRevenue Actual: N/A\nRevenue Forecast: 61.74B
+DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 38.25\nRevenue Actual: N/A\nRevenue Forecast: 61.75B
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-NKE-20261217
@@ -3459,7 +3459,7 @@ UID:earn-KMX-20261217
 SUMMARY:[Earning] CarMax Inc
 DTSTART:20261217T130000Z
 DTEND:20261217T140000Z
-DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 0.4294\nRevenue Actual: N/A\nRevenue Forecast: 6.63B
+DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 0.425\nRevenue Actual: N/A\nRevenue Forecast: 6.63B
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-DRI-20261218
