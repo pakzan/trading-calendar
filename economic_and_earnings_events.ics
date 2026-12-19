@@ -3543,7 +3543,7 @@ UID:eco-SPGlobalServicesPMI-202701061445
 SUMMARY:S&P Global Services PMI
 DTSTART:20270106T144500Z
 DTEND:20270106T151500Z
-DESCRIPTION:Currency: USD\nActual: N/A\nForecast: N/A\nPrevious: 53.8
+DESCRIPTION:Currency: USD\nActual: N/A\nForecast: N/A\nPrevious: 51.7
 END:VEVENT
 BEGIN:VEVENT
 UID:eco-ISMNonManufacturingPrices-202701071500
@@ -3634,35 +3634,35 @@ UID:earn-MS-20270114
 SUMMARY:[Earning] Morgan Stanley
 DTSTART:20270114T130000Z
 DTEND:20270114T140000Z
-DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 2.96\nRevenue Actual: N/A\nRevenue Forecast: 20.25B
+DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 2.89\nRevenue Actual: N/A\nRevenue Forecast: 20.10B
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-WFC-20270114
 SUMMARY:[Earning] Wells Fargo & Company
 DTSTART:20270114T130000Z
 DTEND:20270114T140000Z
-DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 1.86\nRevenue Actual: N/A\nRevenue Forecast: 22.38B
+DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 1.86\nRevenue Actual: N/A\nRevenue Forecast: 22.39B
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-C-20270114
 SUMMARY:[Earning] Citigroup Inc
 DTSTART:20270114T130000Z
 DTEND:20270114T140000Z
-DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 2.34\nRevenue Actual: N/A\nRevenue Forecast: 22.89B
+DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 2.31\nRevenue Actual: N/A\nRevenue Forecast: 22.80B
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-JPM-20270114
 SUMMARY:[Earning] JPMorgan Chase & Co
 DTSTART:20270114T130000Z
 DTEND:20270114T140000Z
-DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 5.83\nRevenue Actual: N/A\nRevenue Forecast: 51.06B
+DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 5.81\nRevenue Actual: N/A\nRevenue Forecast: 50.99B
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-SLB-20270115
 SUMMARY:[Earning] Slb NV
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 0.7464\nRevenue Actual: N/A\nRevenue Forecast: 9.99B
+DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 0.7453\nRevenue Actual: N/A\nRevenue Forecast: 9.99B
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-BNY-20270115
@@ -3683,21 +3683,21 @@ UID:earn-BAC-20270115
 SUMMARY:[Earning] Bank of America Corp
 DTSTART:20270115T130000Z
 DTEND:20270115T140000Z
-DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 1.11\nRevenue Actual: N/A\nRevenue Forecast: 30.46B
+DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 1.1\nRevenue Actual: N/A\nRevenue Forecast: 30.37B
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-PNC-20270115
 SUMMARY:[Earning] PNC Financial Services Group Inc
 DTSTART:20270115T130000Z
 DTEND:20270115T140000Z
-DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 5.03\nRevenue Actual: N/A\nRevenue Forecast: 6.84B
+DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 5.04\nRevenue Actual: N/A\nRevenue Forecast: 6.84B
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-USB-20270115
 SUMMARY:[Earning] U.S. Bancorp
 DTSTART:20270115T130000Z
 DTEND:20270115T140000Z
-DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 1.41\nRevenue Actual: N/A\nRevenue Forecast: 8.08B
+DESCRIPTION:EPS Actual: N/A\nEPS Forecast: 1.41\nRevenue Actual: N/A\nRevenue Forecast: 8.07B
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-CFG-20270115
